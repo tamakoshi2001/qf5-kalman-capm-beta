@@ -1,0 +1,21 @@
+# Python & virtual environments
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Course PDFs / local report build files / legacy R outputs
+*.pdf
+!output_py/*.pdf
+*.tex
+report_qf5.md
+*.aux
+*.dvi
+*.log
+*.out
+*.synctex.gz
+KF_UT_2026.r
+output/
+output_basic/
